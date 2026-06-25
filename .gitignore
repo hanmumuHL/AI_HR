@@ -19,6 +19,9 @@ models/nlp_bert_document-segmentation_chinese-base/*
 # Docker
 docker/mysql/data/
 
+# 计划文档
+plan*.md
+
 # IDE
 .vscode/
 .idea/
