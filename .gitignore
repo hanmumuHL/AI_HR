@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.venv/
+venv/
+
+# 环境变量
+.env
+
+# 模型文件 (大文件不进入 git)
+models/bert-base-chinese/*
+models/bge-m3/*
+models/bge-reranker-large/*
+models/nlp_bert_document-segmentation_chinese-base/*
+!models/.gitkeep
+
+# Docker
+docker/mysql/data/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

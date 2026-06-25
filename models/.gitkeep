@@ -1,0 +1,6 @@
+# 模型文件目录
+# 请将以下模型放入对应子目录：
+# - bert-base-chinese/
+# - bge-m3/
+# - bge-reranker-large/
+# - nlp_bert_document-segmentation_chinese-base/
